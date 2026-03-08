@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pinna.handmade｜推し活がもっと可愛くなる。ギャルが作る一点物ハンドメイド</title>
+  <meta name="description" content="推し活がもっと可愛くなる。ギャルの感性で作るキラキラ可愛いハンドメイド。トレカケース・キーホルダー・小物ケースなど、すべて一点物。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       オープニングアニメーション
+  ═══════════════════════════════════════════ -->
+  <div class="opening" id="opening">
+    <div class="opening-bg" aria-hidden="true"></div>
+    <div class="opening-text">
+      <span class="opening-emoji">✨</span>
+      <p class="opening-line1">あなただけの</p>
+      <p class="opening-line2">ハンドメイドショップ</p>
+      <span class="opening-emoji">💖</span>
+    </div>
+  </div>
+
+  <!-- スクロール進捗バー -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- ═══════════════════════════════════════════
+       メインコンテンツ
+  ═══════════════════════════════════════════ -->
+  <div id="main-content">
+
+    <!-- ✦ キラキラパーティクル -->
+    <div class="sparkle-container" aria-hidden="true"></div>
+
+    <!-- ═══════════════════════════════════════════
+         ① ヒーローセクション
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-clouds" aria-hidden="true">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+      </div>
+
+      <div class="hero-layout">
+        <!-- 左: テキスト -->
+        <div class="hero-inner">
+          <div class="hero-logo">
+            <span class="logo-icon">♡</span>
+            <h1 class="logo-text">pinna.handmade</h1>
+            <span class="logo-icon">♡</span>
+          </div>
+
+          <p class="hero-catch">推し活がもっと<span class="text-gradient">可愛く</span>なる。</p>
+
+          <p class="hero-sub">ギャルが作る一点物ハンドメイド</p>
+
+          <!-- ヒーロー商品カード -->
+          <div class="hero-products">
+            <div class="hero-product-card">
+              <div class="hero-product-img"><img src="S__98418704_0.jpg" alt="トレカケース"></div>
+              <p class="hero-product-name">トレカケース</p>
+            </div>
+            <div class="hero-product-card">
+              <div class="hero-product-img"><img src="S__98418712_0.jpg" alt="キーホルダー"></div>
+              <p class="hero-product-name">キーホルダー</p>
+            </div>
+            <div class="hero-product-card">
+              <div class="hero-product-img"><img src="S__98418717.jpg" alt="推し活小物ケース"></div>
+              <p class="hero-product-name">推し活小物ケース</p>
+            </div>
+          </div>
+
+          <div class="badge-row">
+            <span class="badge"><span class="badge-icon">💖</span>推し活女子に人気</span>
+            <span class="badge"><span class="badge-icon">✨</span>すべて一点物</span>
+            <span class="badge"><span class="badge-icon">🤲</span>すべて手作業</span>
+          </div>
+
+          <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="cta-btn cta-btn--primary">
+            <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>
+            Instagramを見る
+          </a>
+        </div>
+
+        <!-- 右: キャラクター -->
+        <div class="hero-character" id="hero-character">
+          <div class="character-glow" aria-hidden="true"></div>
+          <img src="CD28B4E4-21AB-41A6-89A3-6DD1E2645C70.png" alt="pinna.handmade キャラクター" class="character-img" id="character-img">
+          <div class="character-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="hero-hearts" aria-hidden="true">
+        <span class="floating-heart fh1">♡</span>
+        <span class="floating-heart fh2">♡</span>
+        <span class="floating-heart fh3">♡</span>
+        <span class="floating-heart fh4">♡</span>
+        <span class="floating-heart fh5">♡</span>
+      </div>
+
+      <!-- スクロールヒント -->
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-hint-text">scroll</span>
+        <span class="scroll-hint-arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ② 共感セクション — ストーリー：共感
+    ═══════════════════════════════════════════ -->
+    <section class="empathy" id="empathy">
+      <div class="container">
+        <div class="story-number fade-up" aria-hidden="true">01</div>
+        <h2 class="section-title fade-up">こんな人に<span class="text-gradient">おすすめ</span> ♡</h2>
+        <ul class="empathy-list">
+          <li class="empathy-item reveal" data-reveal="left" data-delay="0">
+            <span class="empathy-check">♡</span>
+            <span>推し活している</span>
+          </li>
+          <li class="empathy-item reveal" data-reveal="right" data-delay="1">
+            <span class="empathy-check">♡</span>
+            <span>トレカを可愛くしたい</span>
+          </li>
+          <li class="empathy-item reveal" data-reveal="left" data-delay="2">
+            <span class="empathy-check">♡</span>
+            <span>人と被らないグッズが欲しい</span>
+          </li>
+          <li class="empathy-item reveal" data-reveal="right" data-delay="3">
+            <span class="empathy-check">♡</span>
+            <span>可愛いキーホルダーが好き</span>
+          </li>
+          <li class="empathy-item reveal" data-reveal="left" data-delay="4">
+            <span class="empathy-check">♡</span>
+            <span>プレゼントを探している</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ③ ブランド説明 — ストーリー：ブランド
+    ═══════════════════════════════════════════ -->
+    <section class="story" id="story">
+      <div class="container">
+        <div class="story-number fade-up" aria-hidden="true">02</div>
+        <h2 class="section-title fade-up">pinna.handmadeとは</h2>
+        <div class="story-card reveal" data-reveal="scale">
+          <div class="story-decoration" aria-hidden="true">✧ ♡ ✧</div>
+          <p class="story-lead">ギャルの感性で作る<br><span class="text-gradient">キラキラ可愛い</span>ハンドメイド</p>
+          <p class="story-body">
+            トレカケースやキーホルダーなど<br>
+            推し活をもっと楽しくするアイテムを<br>
+            一つ一つ手作業で制作しています
+          </p>
+          <p class="story-body">
+            すべて一点物なので<br>
+            <strong>世界に一つだけの特別なアイテム</strong>になります
+          </p>
+          <div class="story-decoration" aria-hidden="true">✧ ♡ ✧</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ④ 制作のこだわり — ストーリー：こだわり
+    ═══════════════════════════════════════════ -->
+    <section class="behind" id="behind">
+      <div class="container">
+        <div class="story-number fade-up" aria-hidden="true">03</div>
+        <h2 class="section-title fade-up">制作の<span class="text-gradient">こだわり</span> ✧</h2>
+        <div class="behind-grid">
+          <div class="behind-card reveal" data-reveal="left" data-delay="0">
+            <div class="behind-icon">🎀</div>
+            <h3>デザイン</h3>
+            <p>ギャルの感性でトレンドを取り入れたキラキラデザイン</p>
+          </div>
+          <div class="behind-card reveal" data-reveal="up" data-delay="1">
+            <div class="behind-icon">✂️</div>
+            <h3>ハンドメイド</h3>
+            <p>一つ一つ丁寧に手作業で制作しています</p>
+          </div>
+          <div class="behind-card reveal" data-reveal="right" data-delay="2">
+            <div class="behind-icon">💎</div>
+            <h3>素材</h3>
+            <p>可愛さと耐久性を兼ね備えた素材を厳選</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ⑤ 他のハンドメイドとの違い — ストーリー：違い
+    ═══════════════════════════════════════════ -->
+    <section class="compare" id="compare">
+      <div class="container">
+        <div class="story-number fade-up" aria-hidden="true">04</div>
+        <h2 class="section-title fade-up">他とは<span class="text-gradient">ここが違う</span> ✦</h2>
+        <div class="compare-table-wrap reveal" data-reveal="scale">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th class="compare-th--label"></th>
+                <th class="compare-th--other">一般的な<br>ハンドメイド</th>
+                <th class="compare-th--pinna">pinna.<br>handmade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="compare-label">デザイン</td>
+                <td class="compare-other">シンプル</td>
+                <td class="compare-pinna">キラキラ可愛い ✨</td>
+              </tr>
+              <tr>
+                <td class="compare-label">一点物</td>
+                <td class="compare-other">△</td>
+                <td class="compare-pinna">すべて一点物 💖</td>
+              </tr>
+              <tr>
+                <td class="compare-label">推し活</td>
+                <td class="compare-other">少ない</td>
+                <td class="compare-pinna">推し活特化 🎀</td>
+              </tr>
+              <tr>
+                <td class="compare-label">SNS映え</td>
+                <td class="compare-other">ふつう</td>
+                <td class="compare-pinna">映え度MAX 📸</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ⑥ 人気商品 — ストーリー：商品
+    ═══════════════════════════════════════════ -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="story-number fade-up" aria-hidden="true">05</div>
+        <h2 class="section-title fade-up"><span class="text-gradient">人気</span>アイテム ♡</h2>
+        <p class="products-lead fade-up">すべて一点物。あなただけの「かわいい」が見つかる。</p>
+
+        <!-- カテゴリ① トレカケース -->
+        <div class="product-category-block reveal" data-reveal="up">
+          <div class="product-category-header">
+            <span class="product-category-icon">💗</span>
+            <h3 class="product-category-title">トレカケース</h3>
+            <span class="product-category-badge">POPULAR</span>
+          </div>
+          <p class="product-category-catch">推しのトレカを世界一かわいく飾れる、キラキラデコケース</p>
+          <div class="product-gallery product-gallery--3">
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item reveal" data-reveal="scale" data-delay="0">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418704_0.jpg" alt="ピンクいちごトレカケース" class="product-gallery-img" loading="lazy">
+                <span class="product-label-tag">POPULAR</span>
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">いちご🍓リボンケース</p>
+            </a>
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item reveal" data-reveal="scale" data-delay="1">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418707_0.jpg" alt="ブルームーントレカケース" class="product-gallery-img" loading="lazy">
+                <span class="product-label-tag">NEW</span>
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">ブルームーン🌙ケース</p>
+            </a>
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item reveal" data-reveal="scale" data-delay="2">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418710_0.jpg" alt="ピンクハートトレカケース" class="product-gallery-img" loading="lazy">
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">ピンクハート💗ケース</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- カテゴリ② キーホルダー -->
+        <div class="product-category-block reveal" data-reveal="up">
+          <div class="product-category-header">
+            <span class="product-category-icon">✨</span>
+            <h3 class="product-category-title">キーホルダー</h3>
+            <span class="product-category-badge">HOT</span>
+          </div>
+          <p class="product-category-catch">バッグにつけた瞬間、推し活のテンション爆上がり♡</p>
+          <div class="product-gallery product-gallery--3">
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item reveal" data-reveal="scale" data-delay="0">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418708_0.jpg" alt="クローバーキーホルダー" class="product-gallery-img" loading="lazy">
+                <span class="product-label-tag">NEW</span>
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">クローバー🍀キーチャーム</p>
+            </a>
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item reveal" data-reveal="scale" data-delay="1">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418712_0.jpg" alt="レオパードハートキーホルダー" class="product-gallery-img" loading="lazy">
+                <span class="product-label-tag">POPULAR</span>
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">レオパード♡ハートチャーム</p>
+            </a>
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item reveal" data-reveal="scale" data-delay="2">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418713.jpg" alt="天使の羽キーホルダー" class="product-gallery-img" loading="lazy">
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">天使の羽🪽チャーム</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- カテゴリ③ 推し活小物ケース -->
+        <div class="product-category-block reveal" data-reveal="up">
+          <div class="product-category-header">
+            <span class="product-category-icon">💎</span>
+            <h3 class="product-category-title">推し活小物ケース</h3>
+            <span class="product-category-badge">GIFT</span>
+          </div>
+          <p class="product-category-catch">アクセや小物を可愛く収納。プレゼントにも◎</p>
+          <div class="product-gallery product-gallery--1">
+            <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="product-gallery-item product-gallery-item--featured reveal" data-reveal="scale" data-delay="0">
+              <div class="product-gallery-img-wrap">
+                <img src="S__98418717.jpg" alt="ハート型推し活小物ケース" class="product-gallery-img" loading="lazy">
+                <span class="product-label-tag">GIFT</span>
+                <div class="product-gallery-overlay">
+                  <span class="product-gallery-overlay-text">♡ 購入する</span>
+                </div>
+              </div>
+              <p class="product-gallery-name">ハート型♡小物ケース</p>
+              <p class="product-gallery-sub">いちご / グリッター / パステルブルーの3色展開</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- 購入CTA -->
+        <div class="products-cta reveal" data-reveal="up">
+          <p class="products-cta-text">✧ 在庫は一点物！見つけたら即ゲットがおすすめ ✧</p>
+          <a href="https://jp.mercari.com/user/profile/298913033?utm_medium=share&utm_source=ios" target="_blank" rel="noopener" class="cta-btn cta-btn--primary">
+            🛒 メルカリで購入する
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ⑦ Instagram導線 — ストーリー：Instagram
+    ═══════════════════════════════════════════ -->
+    <section class="instagram" id="instagram">
+      <div class="container">
+        <div class="story-number fade-up" aria-hidden="true">06</div>
+        <h2 class="section-title fade-up">最新作品は<span class="text-gradient">こちら</span> ✦</h2>
+        <div class="insta-card reveal" data-reveal="scale">
+          <p class="insta-lead">新作や販売情報は<br>Instagramで更新しています</p>
+
+          <div class="insta-mock">
+            <div class="insta-mock-header">
+              <div class="insta-mock-avatar">♡</div>
+              <div class="insta-mock-info">
+                <span class="insta-mock-name">pinna.handmade</span>
+                <span class="insta-mock-handle">ギャルが作るハンドメイドショップ</span>
+              </div>
+              <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="insta-follow-btn">フォロー</a>
+            </div>
+            <div class="insta-mock-grid">
+              <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="insta-mock-post">
+                <img src="S__98418704_0.jpg" alt="" class="insta-post-img" loading="lazy">
+                <span class="insta-post-overlay">♡ 128</span>
+              </a>
+              <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="insta-mock-post">
+                <img src="S__98418712_0.jpg" alt="" class="insta-post-img" loading="lazy">
+                <span class="insta-post-overlay">♡ 96</span>
+              </a>
+              <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="insta-mock-post">
+                <img src="S__98418717.jpg" alt="" class="insta-post-img" loading="lazy">
+                <span class="insta-post-overlay">♡ 112</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="insta-features">
+            <div class="insta-feature">
+              <span class="insta-feature-icon">🆕</span>
+              <span>新作情報</span>
+            </div>
+            <div class="insta-feature">
+              <span class="insta-feature-icon">🛒</span>
+              <span>販売情報</span>
+            </div>
+            <div class="insta-feature">
+              <span class="insta-feature-icon">⭐</span>
+              <span>限定作品</span>
+            </div>
+          </div>
+
+          <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="cta-btn cta-btn--primary">
+            <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>
+            Instagramを見る
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ⑧ レビューセクション
+    ═══════════════════════════════════════════ -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2 class="section-title fade-up">お客様の<span class="text-gradient">声</span> 💬</h2>
+        <div class="review-grid">
+          <div class="review-card reveal" data-reveal="left" data-delay="0">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">トレカケースめちゃくちゃ可愛い！推しがもっと輝いて見える💖 一点物だから特別感がすごい！</p>
+            <span class="review-author">— 推し活女子 Aさん</span>
+          </div>
+          <div class="review-card reveal" data-reveal="up" data-delay="1">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">友達の誕生日にプレゼントしたらめちゃ喜ばれた！キラキラで写真映えもバッチリ✨</p>
+            <span class="review-author">— 20代 Bさん</span>
+          </div>
+          <div class="review-card reveal" data-reveal="right" data-delay="2">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">キーホルダー可愛すぎてバッグにつけてたらめっちゃ褒められた🎀 リピ確定！</p>
+            <span class="review-author">— 推し活女子 Cさん</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ⑨ 最終CTA
+    ═══════════════════════════════════════════ -->
+    <section class="final-cta" id="final-cta">
+      <div class="container">
+        <div class="final-cta-inner reveal" data-reveal="scale">
+          <p class="final-cta-deco" aria-hidden="true">✧ ♡ ✧</p>
+          <h2 class="final-cta-title">あなたの推しを<br>もっと<span class="text-gradient">可愛く</span></h2>
+          <p class="final-cta-sub">世界に一つだけのハンドメイドアイテムで<br>推し活をもっと特別に</p>
+
+          <!-- キャラクター再登場 -->
+          <div class="final-cta-character">
+            <img src="CD28B4E4-21AB-41A6-89A3-6DD1E2645C70.png" alt="" class="final-character-img" aria-hidden="true">
+          </div>
+
+          <a href="https://www.instagram.com/pinna.handmade" target="_blank" rel="noopener" class="cta-btn cta-btn--primary cta-btn--large">
+            <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>
+            Instagramを見る
+          </a>
+          <p class="final-cta-deco" aria-hidden="true">✧ ♡ ✧</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-logo">♡ pinna.handmade ♡</p>
+        <p class="footer-copy">&copy; 2026 pinna.handmade All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div><!-- /main-content -->
+
+  <script src="script.js"></script>
+</body>
+</html>
